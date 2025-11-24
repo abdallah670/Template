@@ -1,0 +1,34 @@
+@font-face {
+    font-family: 'Devil Breeze';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Devil Breeze'), url('https://fonts.cdnfonts.com/s/12053/Devil Breeze Book.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Devil Breeze';
+    font-style: normal;
+    font-weight: 300;
+    src: local('Devil Breeze'), url('https://fonts.cdnfonts.com/s/12053/Devil Breeze Light.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Devil Breeze';
+    font-style: normal;
+    font-weight: 500;
+    src: local('Devil Breeze'), url('https://fonts.cdnfonts.com/s/12053/Devil Breeze Medium.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Devil Breeze';
+    font-style: normal;
+    font-weight: 600;
+    src: local('Devil Breeze'), url('https://fonts.cdnfonts.com/s/12053/Devil Breeze Demi.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Devil Breeze';
+    font-style: normal;
+    font-weight: 700;
+    src: local('Devil Breeze'), url('https://fonts.cdnfonts.com/s/12053/Devil Breeze Bold.woff') format('woff');
+}
